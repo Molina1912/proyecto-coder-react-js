@@ -2,6 +2,8 @@
 
 Tienda en línea básica desarrollada en **React** como proyecto académico. Permite explorar productos por categoría, ver detalles, agregar al carrito y finalizar la compra. Los datos se almacenan en **Firebase Firestore**.
 
+**Deploy en Netlify** https://proyecto-coder-react-js.netlify.app/ 
+
 ## Funcionalidades
 
 -  Listado de productos desde **Firebase Firestore**
@@ -31,14 +33,15 @@ Tienda en línea básica desarrollada en **React** como proyecto académico. Per
 ## Estructura del proyecto
 
 src/
-├── components/ # Componentes reutilizables (NavBar, Footer)
-├── components/containers # Componentes con lógica (ProductListContainer, Cart)
-├── components/presentation # Componentes visuales (ProductCard, CartItem)
-├── context/ # CartContext.jsx
-├── pages/ # Páginas principales (ItemDetail, CheckoutForm)
-├── services/ # Configuración de Firebase
-├── hooks/ # useProducts.js
-└── App.jsx # Rutas principales
+
+components/ # Componentes reutilizables (NavBar, Footer)
+components/containers # Componentes con lógica (ProductListContainer, Cart)
+components/presentation # Componentes visuales (ProductCard, CartItem)
+context/ # CartContext.jsx
+pages/ # Páginas principales (ItemDetail, CheckoutForm)
+services/ # Configuración de Firebase
+hooks/ # useProducts.js
+App.jsx # Rutas principales
 
 ## Notas
 
